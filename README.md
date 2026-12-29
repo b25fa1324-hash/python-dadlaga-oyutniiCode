@@ -24,4 +24,4 @@ This repository contains my work for the Python Programming Practicum.
 - Git and GitHub
 
 ## Certificates
-- [Kaggle Learn – Python Certificate](certificates/01_Intro_To_Programming.pdf)
+- [Kaggle Learn – Intro To Programming Certificate](certificates/01_Intro_To_Programming.pdf)
